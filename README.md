@@ -1,3 +1,9 @@
 # URL Shortener Microservice
 
-This is the boilerplate code for the URL Shortener Microservice project. Instructions for building your project can be found at https://www.freecodecamp.org/learn/back-end-development-and-apis/back-end-development-and-apis-projects/url-shortener-microservice.
+Run `npm ci` and `npm start`, then open [http://localhost:3000/](http://localhost:3000/). Set `PORT` to use a different port.
+
+- `POST /api/shorturl` accepts a `url` field from an HTML form or JSON. It returns `original_url` and a numeric `short_url`.
+- `GET /api/shorturl/1` redirects to the URL associated with ID 1.
+- Invalid input returns `{"error":"invalid url"}`.
+
+The service stores shortened links in the local `short-urls.json` file so they survive a restart.
